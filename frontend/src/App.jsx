@@ -24,6 +24,7 @@ export default function App() {
   const [tripCompleted, setTripCompleted] = useState(false);
   const [driverLocation, setDriverLocation] = useState(null);
 
+  //Test
   // Poll ride status when active ride exists
   useEffect(() => {
     if (!activeRide) return;
